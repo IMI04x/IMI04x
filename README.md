@@ -63,13 +63,13 @@ I am a second-year Master’s student in **Decision Engineering (Ingénierie de 
 
 ## Selected Academic Projects & Research
 
-> *Code repositories and reproducible notebooks for these projects are currently being cleaned, documented, and prepared for public release.*
+> *Public repositories are being released incrementally — [**`quant-risk-platform`**](https://github.com/IMI04x/quant-risk-platform) is now live!*
 
 | Project | Domain | Stack & Methods | Summary |
 | :--- | :--- | :--- | :--- |
 | **GenAI Decision Support System for Scholarship Administration** | Applied AI / MCDA | Python, Flask, LLMs, MCDA | End-to-end prototype parsing student dossiers and scoring candidates via an MCDA matrix with eligibility checks, audit logs, anomaly detection, and fairness/hallucination safeguards. |
 | **The Architectural Evolution of Generative AI (2022–2026)** | Academic Research | IEEE Systematic Review | Supervised literature review examining the structural evolution of generative AI architectures from 2022 to 2026. |
-| **Quantitative Analytics Platform** | Financial Analytics | Python, Flask API, Streamlit, statsmodels | Interactive risk and volatility web application featuring rolling GARCH volatility, correlation matrices, Monte Carlo simulations, and VaR / CVaR reporting. |
+| [**Quantitative Analytics Platform**](https://github.com/IMI04x/quant-risk-platform) | Financial Analytics | Python, Flask API, Streamlit, SciPy, Docker | Interactive risk and volatility web application featuring rolling GARCH(1,1) volatility, correlation matrices, Monte Carlo simulations, and VaR / CVaR reporting. |
 | **Econometric Study of Commodity Volatility** | Econometrics | Python, R, ARCH / GARCH / EGARCH | Event study measuring commodity price volatility reactions to macroeconomic announcements. |
 
 ---
